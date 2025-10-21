@@ -1,0 +1,118 @@
+/* General navbar styles */
+.navbar {
+  background-color: #2DA3DA;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Logo section */
+.logo img {
+  height: 70px;
+  width:169px ;
+  margin-left:0px;
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.nav-links li {
+  position: relative;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.nav-links li:hover {
+  color: #ffe6f2;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 35px;
+  background: white;
+  color: black;
+  border-radius: 5px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
+  padding: 10px 0;
+  min-width: 180px;
+  margin: 0;
+  list-style: none;
+}
+
+.dropdown li {
+  padding: 10px 20px;
+}
+
+.dropdown li:hover {
+  background: #f2f2f2;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 10px 30px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #2DA3DA;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    gap: 20px;
+    display: none;
+    padding: 20px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .dropdown {
+    position: static;
+    box-shadow: none;
+    background: #1b83b7;
+  }
+
+  .dropdown li {
+    color: white;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .logo img {
+    height:169px;
+    weight:70px;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav-links li {
+    font-size: 14px;
+  }
+}
